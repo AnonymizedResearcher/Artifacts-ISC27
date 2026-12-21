@@ -2,7 +2,8 @@
 
 The following is a description of artifact for the paper "Investigating Job Scheduling Configurations in Flux Hierarchies" under review.
 
-**Note**: For reproducibility, the file system paths in the scripts need to be adapted accordingly.
+**Note 1**: For reproducibility, the file system paths in the scripts need to be adapted accordingly.
+**Note 2**: The artifacts do not include experimental results. These must be reproduced by executing the experiments according to the instructions provided in this README.
 
 ## Table of Contents
 
