@@ -1,0 +1,17 @@
+Searching: results/10_phase1/dane/none
+Files found: 600
+Searching: results/10_phase1/dane/horizontal
+Files found: 2400
+Searching: results/10_phase1/dane/vertical
+Files found: 2400
+Found 0 unique experiments with failed jobs.
+Found 8,640,000 total jobs.
+Found 0 failed jobs.
+Failure rate: 0.00%
+--------------------------------
+Failed jobs by problem class and resource class:
+AL: 0
+AH: 0
+CL: 0
+CH: 0
+================================
